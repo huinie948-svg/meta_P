@@ -1,0 +1,860 @@
+﻿Endpoint,StudyID,Analysis CSV record,Sheet1 row,BA fertilizer type,Proposed subgroup,Prior source adjudication,Effect data pending,Five-category group,Classification basis
+AP,9,15,70,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,9,16,71,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,9,17,72,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,9,18,73,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,16,35,140,nk,nk,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,16,36,141,nk,nk,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,16,37,142,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,16,38,143,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,16,41,146,nk,nk,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,16,42,147,nk,nk,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,16,43,148,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,16,44,149,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,26,132,417,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,26,133,418,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,49,163,626,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,164,627,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,165,628,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,166,629,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,168,631,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,169,632,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,170,633,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,49,171,634,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,70,207,772,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,70,208,773,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,72,210,779,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,72,211,780,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,73,214,789,sb + a.niger + rp to the soil,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,73,215,790,sb + a.niger + rp to the soil,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,79,226,834,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,79,227,835,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,83,236,925,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,83,237,926,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,83,238,927,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,83,239,928,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,94,253,1006,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,94,254,1007,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,94,255,1008,bc,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,94,256,1009,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,94,257,1010,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,103,267,1060,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,103,268,1061,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,103,269,1062,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,103,270,1063,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,103,271,1064,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,103,272,1065,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,106,285,1102,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,106,286,1103,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,106,287,1104,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,106,288,1105,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,112,293,1132,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,112,294,1133,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,298,1141,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,299,1142,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,300,1143,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,301,1144,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,302,1145,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,303,1146,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,304,1147,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,305,1148,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,306,1149,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,307,1150,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,308,1151,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,114,309,1152,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,120,316,1177,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,120,317,1178,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,120,318,1179,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,120,319,1180,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,120,320,1181,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,120,321,1182,tcp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,130,353,1248,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,354,1249,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,355,1250,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,359,1254,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,360,1255,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,361,1256,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,365,1260,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,366,1261,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,130,367,1262,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,134,370,1271,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,134,371,1272,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,135,373,1276,organic material,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,139,383,1340,"rice residue, wheat residue",Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,139,385,1342,"rice residue, wheat residue",Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,139,387,1344,"rice residue, wheat residue",Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,139,389,1346,"rice residue, wheat residue",Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,140,391,1348,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,140,392,1349,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,140,393,1350,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,145,417,1395,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,418,1396,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,419,1397,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,420,1398,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,421,1399,b.sed,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,145,422,1400,b.sed,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,145,423,1401,b.sed,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,145,424,1402,b.sed,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,145,425,1403,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,426,1404,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,427,1405,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,145,428,1406,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,161,463,1467,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,161,464,1468,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,162,465,1474,csms: coir: vermiculite,csms: coir: vermiculite,Non-P inputs / background nutrients,FALSE,Biochar / soil conditioners,Mixed growing substrate by material label; not evidence of independent application
+AP,162,466,1475,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+AP,162,467,1476,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+AP,163,468,1483,short-chain polyp fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,163,469,1484,short-chain polyp fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,165,471,1488,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,472,1489,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,474,1491,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,475,1492,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,477,1494,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,478,1495,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,480,1497,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,481,1498,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,483,1500,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,484,1501,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,486,1503,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,165,487,1504,n fertilizer,n fertilizer,Unclear material or treatment,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,166,489,1506,cariier,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+AP,166,490,1507,cariier,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+AP,168,493,1512,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,174,528,1581,diatomaceous,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,175,529,1582,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,175,530,1583,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,176,531,1586,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,176,532,1587,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,179,537,1594,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,179,538,1595,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,181,551,1611,rape straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,571,1648,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,572,1649,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,573,1650,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,577,1654,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,578,1655,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,579,1656,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,583,1660,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,584,1661,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,186,585,1662,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,191,593,1680,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,191,594,1681,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,191,595,1682,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,207,616,1751,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,207,617,1752,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,207,618,1753,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,207,619,1754,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,207,620,1755,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,207,621,1756,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,209,629,1764,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,209,630,1765,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,210,634,1772,n,n,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,210,635,1773,pk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,210,636,1774,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,210,637,1775,n,n,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,210,638,1776,pk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,210,639,1777,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,211,641,1788,vc,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,211,642,1789,fym,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,211,643,1790,lc,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,213,647,1800,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,213,649,1802,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,226,684,2020,100-sul,100-sul,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,226,685,2021,75-sul:25-fel,75-sul:25-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,226,686,2022,50-sul:50-fel,50-sul:50-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,226,687,2023,25-sul:75-fel,25-sul:75-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,226,688,2024,100-fel,100-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,234,693,2051,NAno humus,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,234,694,2052,NAno humus+fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,240,709,2077,fresh filter cake,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,240,710,2078,fresh filter cake,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,240,711,2079,composted filter cake,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,240,712,2080,composted filter cake,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,241,716,2084,composite,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,241,717,2085,composite,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,241,718,2086,composite,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,241,722,2090,composite,Organic amendments,Organic amendments,TRUE,Organic amendments,Previously confirmed group
+AP,241,723,2091,composite,Organic amendments,Organic amendments,TRUE,Organic amendments,Previously confirmed group
+AP,241,724,2092,composite,Organic amendments,Organic amendments,TRUE,Organic amendments,Previously confirmed group
+AP,244,734,2110,NAno-rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,244,735,2111,encapsulated NAno-rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,249,747,2131,vermicompost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,249,748,2132,vermicompost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,249,749,2133,vermicompost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,249,750,2134,vermicompost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,251,753,2137,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,251,754,2138,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,256,760,2196,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,761,2197,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,762,2198,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,763,2199,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,764,2200,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,770,2206,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,771,2207,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,772,2208,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,773,2209,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,256,774,2210,compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,260,777,2227,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,262,781,2233,NA,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,269,787,2273,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,274,802,2296,n fertilizer,n fertilizer,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,274,803,2297,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,274,804,2298,"n fertilizer, p fertilizer",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,279,824,2328,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,279,825,2329,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,279,826,2330,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,284,843,2382,cattle manure compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,284,844,2383,compost + biochar,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,284,845,2384,chemical fertilizers,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,284,847,2386,cattle manure compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,284,848,2387,compost + biochar,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,284,849,2388,chemical fertilizers,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,293,851,2457,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,293,853,2459,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,293,855,2461,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,293,857,2463,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,298,861,2487,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,298,862,2488,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,298,863,2489,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,298,864,2490,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,298,865,2491,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,299,867,2505,half of required fertilizer (f1/2),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,299,868,2506,full fertilizer (f1),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,299,869,2507,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,299,870,2508,biochar+half of required fertilizer (f1/2),Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,299,871,2509,biochar+full fertilizer (f1),Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,299,873,2511,half of required fertilizer (f1/2),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,299,874,2512,full fertilizer (f1),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,299,875,2513,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,299,876,2514,biochar+half of required fertilizer (f1/2),Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,299,877,2515,biochar+full fertilizer (f1),Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,300,879,2517,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,300,880,2518,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,300,882,2520,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,300,883,2521,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,306,888,2593,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,313,900,2631,ssv,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,313,901,2632,iof,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,322,906,2642,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,322,907,2643,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,322,908,2644,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,927,2675,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,928,2676,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,929,2677,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,930,2678,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,931,2679,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,324,932,2680,tricalcium phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,325,934,2682,phosphogypsum,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,325,935,2683,phosphogypsum,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,325,936,2684,phosphogypsum,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+AP,325,937,2685,cow manure,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,325,938,2686,phosphogypsum+cow manure,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,325,939,2687,phosphogypsum+cow manure,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,325,940,2688,phosphogypsum+cow manure,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,329,945,2697,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,329,947,2699,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,333,964,2737,sugar beet,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,333,965,2738,sugar beet,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,333,966,2739,sugar beet,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,333,967,2740,sugar beet,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,334,969,2747,mineral nk fertilizer,mineral nk fertilizer,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+AP,334,970,2748,mineral npk fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,334,971,2749,halforganic amendment plus halfmineral fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+AP,334,972,2750,organic amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,335,975,2758,organic residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,335,976,2759,organic residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,982,2769,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,983,2770,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,984,2771,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,985,2772,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,986,2773,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,992,2779,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,993,2780,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,994,2781,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,995,2782,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,336,996,2783,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,341,1007,2822,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,341,1008,2823,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,341,1009,2824,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,341,1010,2825,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,341,1011,2826,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,342,1013,2828,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,343,1017,2836,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,343,1018,2837,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,343,1019,2838,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,346,1039,2858,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,346,1040,2859,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,346,1041,2860,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,349,1055,2887,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1056,2888,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1057,2889,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1058,2890,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1059,2891,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1060,2892,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1061,2893,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1062,2894,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1063,2895,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1064,2896,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1065,2897,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1066,2898,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1067,2899,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1068,2900,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1069,2901,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1070,2902,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1071,2903,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,349,1072,2904,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+AP,350,1074,2906,spent mushroom substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+AP,373,1113,3002,peat,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+AP,373,1114,3003,biochar,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+AP,373,1115,3004,spent mushroom substrate,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,7,27,33,inorganic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,7,28,34,organic p,organic p,Other inputs,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,7,29,35,inorganic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,7,30,36,organic p,organic p,Other inputs,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,7,31,37,inorganic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,7,32,38,organic p,organic p,Other inputs,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,7,33,39,inorganic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,7,34,40,organic p,organic p,Other inputs,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,9,42,54,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,43,55,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,44,56,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,45,57,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,50,62,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,51,63,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,52,64,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,9,53,65,organic p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,17,104,150,soluble p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,17,105,151,soluble p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,17,106,152,pa-rp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,17,107,153,pa-rp,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,19,121,179,composted sesidue addition,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,19,123,181,composted sesidue addition,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,26,272,409,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,26,273,410,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,28,280,425,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,281,426,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,282,427,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,283,428,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,284,429,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,285,430,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,286,431,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,287,432,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,288,433,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,289,434,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,290,435,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,291,436,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,292,437,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,293,438,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,294,439,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,295,440,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,296,441,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,297,442,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,304,449,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,305,450,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,306,451,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,307,452,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,308,453,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,309,454,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,310,455,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,311,456,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,312,457,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,313,458,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,314,459,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,315,460,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,316,461,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,317,462,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,318,463,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,319,464,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,320,465,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,321,466,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,328,473,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,329,474,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,330,475,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,331,476,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,332,477,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,333,478,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,334,479,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,335,480,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,336,481,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,337,482,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,338,483,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,339,484,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,340,485,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,341,486,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,342,487,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,343,488,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,344,489,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,345,490,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,352,497,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,353,498,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,354,499,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,355,500,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,356,501,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,357,502,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,358,503,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,359,504,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,360,505,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,361,506,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,362,507,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,363,508,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,364,509,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,365,510,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,366,511,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,367,512,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,368,513,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,28,369,514,"nh4h2po4,cn2h4o",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,45,399,577,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,400,578,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,401,579,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,402,580,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,405,583,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,406,584,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,407,585,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,408,586,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,411,589,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,412,590,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,413,591,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,414,592,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,417,595,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,418,596,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,419,597,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,420,598,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,423,601,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,424,602,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,425,603,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,426,604,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,429,607,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,430,608,cattle manure,cattle manure,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,431,609,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,45,432,610,biowaste compost,biowaste compost,Historical fertilizer background,FALSE,Organic amendments,Material label only; retain original study context in preceding column
+Phosphatase,49,436,616,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,437,617,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,438,618,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,439,619,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,441,621,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,442,622,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,443,623,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,49,444,624,zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,55,490,692,opw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,491,693,opw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,492,694,opw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,493,695,sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,494,696,sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,495,697,sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,496,698,opw+sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,497,699,opw+sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,55,498,700,opw+sb,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,64,519,736,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,64,520,737,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,64,523,740,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,64,524,741,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,67,533,757,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,67,535,759,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,72,546,785,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,72,547,786,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,73,550,793,sb + a.niger + rp to the soil,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,73,551,794,sb + a.niger + rp to the soil,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,77,567,818,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,77,568,819,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,79,577,830,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,79,578,831,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,83,646,907,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,647,908,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,650,911,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,651,912,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,654,931,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,655,932,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,658,935,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,83,659,936,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,86,679,956,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,680,957,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,681,958,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,682,959,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,683,960,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,684,961,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,685,962,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,686,963,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,86,687,964,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,94,705,994,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,94,706,995,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,94,707,996,bc,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,94,708,997,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,94,709,998,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,94,711,1000,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,94,712,1001,p ,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,94,713,1002,bc,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,94,714,1003,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,94,715,1004,p+bc,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,97,718,1015,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,103,750,1068,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,751,1069,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,752,1070,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,753,1071,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,754,1072,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,755,1073,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,758,1076,10ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,759,1077,10ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,760,1078,20ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,761,1079,20ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,762,1080,30ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,103,763,1081,30ml,Mineral P fertilizer,Mineral P fertilizer,TRUE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,106,776,1110,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,106,777,1111,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,106,778,1112,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,106,779,1113,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,109,785,1121,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,109,786,1122,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,109,787,1123,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,109,788,1124,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,109,789,1125,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,109,790,1126,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,110,792,1128,zeolite,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,110,793,1129,pistachio husk biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,112,794,1136,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,112,795,1137,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,799,1156,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,800,1157,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,801,1158,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,802,1159,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,803,1160,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,804,1161,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,805,1162,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,806,1163,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,807,1164,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,808,1165,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,809,1166,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,114,810,1167,palm oil mill effluent,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,134,851,1273,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,134,852,1274,p,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,135,854,1278,organic material,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,921,1407,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,922,1408,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,923,1409,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,924,1410,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,925,1411,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,926,1412,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,927,1413,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,928,1414,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,929,1415,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,930,1416,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,931,1417,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,932,1418,m,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,933,1419,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,934,1420,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,935,1421,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,145,936,1422,s.s,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,149,938,1434,chitooligosaccharides solution,chitooligosaccharides solution,Other inputs,FALSE,Outside five groups,Foliar-applied biostimulant; no independent soil amendment
+Phosphatase,161,947,1469,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,161,948,1470,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,162,949,1477,csms: coir: vermiculite,csms: coir: vermiculite,Non-P inputs / background nutrients,FALSE,Biochar / soil conditioners,Mixed growing substrate by material label; not evidence of independent application
+Phosphatase,162,950,1478,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,162,951,1479,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,162,952,1480,csms: coir: vermiculite,csms: coir: vermiculite,Non-P inputs / background nutrients,FALSE,Biochar / soil conditioners,Mixed growing substrate by material label; not evidence of independent application
+Phosphatase,162,953,1481,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,162,954,1482,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,163,955,1485,short-chain polyp fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,163,956,1486,short-chain polyp fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,179,982,1597,straw,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,179,983,1598,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,202,1026,1734,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,202,1027,1735,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,202,1028,1736,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,210,1036,1781,n,n,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,210,1037,1782,pk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,210,1038,1783,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,210,1039,1784,n,n,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,210,1040,1785,pk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,210,1041,1786,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,211,1043,1792,vc,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,211,1044,1793,fym,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,211,1045,1794,lc,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,217,1065,1838,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,217,1067,1840,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,217,1069,1842,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,220,1078,1853,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1079,1854,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1080,1855,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1081,1856,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1082,1857,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1083,1858,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1084,1859,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1085,1860,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1086,1861,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1087,1862,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1088,1863,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1089,1864,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1090,1865,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1091,1866,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1092,1867,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1093,1868,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1094,1869,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1095,1870,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1096,1871,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1097,1872,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1098,1873,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1099,1874,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1100,1875,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1101,1876,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1110,1885,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1111,1886,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1112,1887,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1113,1888,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1114,1889,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1115,1890,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1116,1891,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1117,1892,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1118,1893,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1119,1894,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1120,1895,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1121,1896,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1122,1897,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1123,1898,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1124,1899,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1125,1900,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1126,1901,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1127,1902,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1128,1903,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1129,1904,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1130,1905,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1131,1906,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1132,1907,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1133,1908,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1142,1917,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1143,1918,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1144,1919,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1145,1920,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1146,1921,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1147,1922,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1148,1923,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1149,1924,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1150,1925,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1151,1926,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1152,1927,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1153,1928,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1154,1929,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1155,1930,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1156,1931,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1157,1932,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1158,1933,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1159,1934,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1160,1935,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1161,1936,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1162,1937,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1163,1938,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1164,1939,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1165,1940,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1174,1949,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1175,1950,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1176,1951,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1177,1952,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1178,1953,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1179,1954,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1180,1955,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1181,1956,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1182,1957,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1183,1958,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1184,1959,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1185,1960,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1186,1961,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1187,1962,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1188,1963,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1189,1964,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1190,1965,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1191,1966,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1192,1967,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1193,1968,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1194,1969,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1195,1970,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1196,1971,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,220,1197,1972,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,226,1224,2014,100-sul,100-sul,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,226,1225,2015,75-sul:25-fel,75-sul:25-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,226,1226,2016,50-sul:50-fel,50-sul:50-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,226,1227,2017,25-sul:75-fel,25-sul:75-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,226,1228,2018,100-fel,100-fel,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,228,1230,2026,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,230,1238,2034,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,233,1249,2048,leaf manure,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,233,1250,2049,animal manure,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,260,1309,2229,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1328,2256,zn seed priming,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1329,2257,soil zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1330,2258,zn seed priming,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1331,2259,soil zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1332,2260,zn seed priming,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1333,2261,soil zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1334,2262,zn seed priming,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,267,1335,2263,soil zn,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,269,1343,2271,NA,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,270,1345,2275,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,279,1361,2334,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,279,1362,2335,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,279,1363,2336,tri-calcium phosphate (tcp),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1398,2403,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1399,2404,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1400,2405,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1401,2406,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1402,2407,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,287,1403,2408,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,290,1404,2409,peat,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,290,1405,2410,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,290,1406,2411,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,293,1444,2449,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,293,1446,2451,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,293,1448,2453,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,293,1450,2455,k-feldspar,k-feldspar,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,298,1470,2493,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,298,1471,2494,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,298,1472,2495,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,298,1473,2496,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,298,1474,2497,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,298,1476,2499,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,298,1477,2500,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,298,1478,2501,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,298,1479,2502,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,298,1480,2503,"p fertilizer, biochar",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,300,1482,2523,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1483,2524,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1485,2526,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1486,2527,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1488,2529,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1489,2530,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1491,2532,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,300,1492,2533,organic manure amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,303,1495,2544,wood ash,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,303,1496,2545,wood ash,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,303,1499,2548,wood ash,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,303,1500,2549,wood ash,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1513,2562,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1514,2563,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1515,2564,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1516,2565,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1517,2566,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1518,2567,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1519,2568,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1520,2569,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1521,2570,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1522,2571,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1523,2572,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1524,2573,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1529,2578,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1530,2579,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1531,2580,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1532,2581,manure biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1533,2582,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1534,2583,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1535,2584,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1536,2585,straw biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1537,2586,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1538,2587,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1539,2588,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,305,1540,2589,wood biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+Phosphatase,306,1542,2591,npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1561,2622,ca-nitrate (no3),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1562,2623,ca-nitrate (no3),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1563,2624,ca-nitrate (no3),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1564,2625,ca-nitrate (no3),Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1565,2626,"dmpp-stabilized
+ammonium",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1566,2627,"dmpp-stabilized
+ammonium",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1567,2628,"dmpp-stabilized
+ammonium",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,312,1568,2629,"dmpp-stabilized
+ammonium",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,329,1584,2693,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,329,1586,2695,sugar beet residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,332,1605,2730,kh2po4,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,332,1606,2731,kh2po4,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,332,1607,2732,kh2po4,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,334,1609,2752,mineral nk fertilizer,mineral nk fertilizer,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+Phosphatase,334,1610,2753,mineral npk fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,334,1611,2754,halforganic amendment plus halfmineral fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,334,1612,2755,organic amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,335,1615,2762,organic residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,335,1616,2763,organic residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1622,2789,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1623,2790,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1624,2791,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1625,2792,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1626,2793,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1632,2799,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1633,2800,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1634,2801,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1635,2802,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,336,1636,2803,p-enriched compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,342,1646,2830,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,342,1648,2832,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,346,1652,2864,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,346,1653,2865,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,346,1654,2866,fermented dryoc residue,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,350,1663,2908,spent mushroom substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+Phosphatase,365,1678,2966,50%npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,365,1679,2967,"compost,50%npk",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,365,1680,2968,75%npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,365,1681,2969,"compost,75%npk",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,365,1682,2970,100%npk,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+Phosphatase,365,1683,2971,"compost,100%npk",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1691,2979,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1692,2980,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1693,2981,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1694,2982,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1695,2983,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,367,1696,2984,NA,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+Phosphatase,373,1705,3006,peat,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,373,1706,3007,biochar,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+Phosphatase,373,1707,3008,spent mushroom substrate,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+TP,26,13,413,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+TP,26,14,414,organic substrate,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+TP,72,29,782,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,72,30,783,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,83,37,917,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,83,38,918,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,83,39,919,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,83,40,920,phosphate fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,43,1052,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,44,1053,10ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,45,1054,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,46,1055,20ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,47,1056,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,103,48,1057,30ml,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,112,49,1134,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+TP,112,50,1135,tomato plant residue compost,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+TP,162,61,1471,csms: coir: vermiculite,csms: coir: vermiculite,Non-P inputs / background nutrients,FALSE,Biochar / soil conditioners,Mixed growing substrate by material label; not evidence of independent application
+TP,162,62,1472,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+TP,162,63,1473,sms biochar,Inoculant carrier,Non-P inputs / background nutrients,FALSE,Inoculant carrier,Previously confirmed group
+TP,176,78,1584,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,176,79,1585,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,191,97,1676,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,191,98,1677,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,191,99,1678,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,209,107,1767,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,209,108,1768,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,216,110,1836,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,252,126,2142,p fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,252,127,2143,p fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,252,128,2144,p fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,254,131,2171,orthoclase,orthoclase,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,254,132,2172,orthoclase,orthoclase,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,254,133,2173,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,254,134,2174,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,254,135,2175,"orthoclase, rock phosphate",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,254,136,2176,"orthoclase, rock phosphate",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,254,139,2179,orthoclase,orthoclase,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,254,140,2180,orthoclase,orthoclase,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,254,141,2181,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,254,142,2182,rock phosphate,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,254,143,2183,"orthoclase, rock phosphate",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,254,144,2184,"orthoclase, rock phosphate",Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,274,147,2300,n fertilizer,n fertilizer,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,274,148,2301,p fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,274,149,2302,"n fertilizer, p fertilizer",Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,302,165,2541,biochar,Biochar / soil conditioners,Biochar / soil conditioners,FALSE,Biochar / soil conditioners,Previously confirmed group
+TP,334,170,2742,mineral nk fertilizer,mineral nk fertilizer,Non-P inputs / background nutrients,FALSE,Outside five groups,"BA label specifies an N/NK/K input, with no P input indicated by that label"
+TP,334,171,2743,mineral npk fertilizer,Mineral P fertilizer,Mineral P fertilizer,FALSE,Mineral P fertilizer,Previously confirmed group
+TP,334,172,2744,halforganic amendment plus halfmineral fertilizer,Combined amendments,Combined amendments,FALSE,Combined amendments,Previously confirmed group
+TP,334,173,2745,organic amendment,Organic amendments,Organic amendments,FALSE,Organic amendments,Previously confirmed group
+TP,373,186,2998,peat,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+TP,373,187,2999,biochar,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group
+TP,373,188,3000,spent mushroom substrate,Inoculant carrier,No reported co-amendment,FALSE,Inoculant carrier,Previously confirmed group

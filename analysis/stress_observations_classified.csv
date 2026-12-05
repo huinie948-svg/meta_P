@@ -1,0 +1,499 @@
+﻿endpoint,source_csv_row,study.id,publication,stress,specific.background,rate,stress_class,coding_basis
+AP,76,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,77,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,78,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,79,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,80,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,81,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,82,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,83,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,84,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,85,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,86,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,87,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,88,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,89,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+AP,90,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,91,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,92,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,93,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,94,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,95,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,96,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,97,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,98,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,99,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,100,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,101,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,102,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,103,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+AP,104,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,105,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,106,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,107,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,108,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,109,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,110,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,111,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,112,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,113,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,114,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,115,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,116,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,117,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+AP,158,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+AP,159,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+AP,180,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+AP,181,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+AP,182,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+AP,225,79,"li, mengying(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,227,79,"li, mengying(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,250,93,"he, lizhiï¼2024ï¼",stress,heavy metal,cd,Metal/metalloid,Extracted treatment label
+AP,251,93,"he, lizhiï¼2024ï¼",stress,heavy metal,cd,Metal/metalloid,Extracted treatment label
+AP,266,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,268,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,270,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,272,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,276,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+AP,277,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+AP,278,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+AP,282,106,"xiao, yan(2021)",stress,cd,10mg/kg,Metal/metalloid,Extracted treatment label
+AP,283,106,"xiao, yan(2021)",stress,cd,20mg/kg,Metal/metalloid,Extracted treatment label
+AP,284,106,"xiao, yan(2021)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+AP,286,106,"xiao, yan(2021)",stress,cd,10mg/kg,Metal/metalloid,Extracted treatment label
+AP,287,106,"xiao, yan(2021)",stress,cd,20mg/kg,Metal/metalloid,Extracted treatment label
+AP,288,106,"xiao, yan(2021)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+AP,290,107,"sun, dongnian(2021)",stress,polychloriNAted biphenyls,NA,Organic contamination,Extracted treatment label
+AP,292,111,"islam, faisal(2016)",stress,salt,NA,Salinity,Extracted treatment label
+AP,322,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,323,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,324,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,325,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,326,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,327,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,328,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,329,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,330,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,331,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,332,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,333,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,334,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,335,124,"zhang, yu",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,336,125,"chen, jinxia(2024)",stress,salt,0.0438,Salinity,Extracted treatment label
+AP,337,125,"chen, jinxia(2024)",stress,salt,0.0877,Salinity,Extracted treatment label
+AP,338,125,"chen, jinxia(2024)",stress,salt,0.1316,Salinity,Extracted treatment label
+AP,339,125,"chen, jinxia(2024)",stress,salt,0.1755,Salinity,Extracted treatment label
+AP,341,127,"yang,xue(2024)",stress,dry,5% peg,Drought,Extracted treatment label
+AP,342,127,"yang,xue(2024)",stress,dry,10% peg,Drought,Extracted treatment label
+AP,343,127,"yang,xue(2024)",stress,dry,15% peg,Drought,Extracted treatment label
+AP,344,127,"yang,xue(2024)",stress,dry,20% peg,Drought,Extracted treatment label
+AP,345,127,"yang,xue(2024)",stress,dry,25% peg,Drought,Extracted treatment label
+AP,356,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,357,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,358,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,359,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,360,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,361,130,"ouhaddou, redouane(2023)",stress,salt,50mm,Salinity,Extracted treatment label
+AP,362,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,363,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,364,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,365,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,366,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,367,130,"ouhaddou, redouane(2023)",stress,salt,100mm,Salinity,Extracted treatment label
+AP,369,132,"wang, hong-rui(2023)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,439,153,"singh, mahendra(2023)",stress,as,5ppm,Metal/metalloid,Extracted treatment label
+AP,440,153,"singh, mahendra(2023)",stress,as,5ppm,Metal/metalloid,Extracted treatment label
+AP,441,153,"singh, mahendra(2023)",stress,as,10ppm,Metal/metalloid,Extracted treatment label
+AP,442,153,"singh, mahendra(2023)",stress,as,10ppm,Metal/metalloid,Extracted treatment label
+AP,443,153,"singh, mahendra(2023)",stress,as,20ppm,Metal/metalloid,Extracted treatment label
+AP,444,153,"singh, mahendra(2023)",stress,as,20ppm,Metal/metalloid,Extracted treatment label
+AP,455,160,"wang, wei(2024)",stress,salt,150mm,Salinity,Extracted treatment label
+AP,456,160,"wang, wei(2024)",stress,salt,300mm,Salinity,Extracted treatment label
+AP,457,160,"wang, wei(2024)",stress,salt,450mm,Salinity,Extracted treatment label
+AP,458,160,"wang, wei(2024)",stress,alkali,50mm,Alkalinity,Extracted treatment label
+AP,459,160,"wang, wei(2024)",stress,alkali,100mm,Alkalinity,Extracted treatment label
+AP,460,160,"wang, wei(2024)",stress,alkali,150mm,Alkalinity,Extracted treatment label
+AP,461,160,"wang, wei(2024)",stress,salt+alkali,150nm+50mm,Combined salinity and alkalinity,"Wang et al. 2024, Table 1: NaCl and alkaline salts applied together."
+AP,462,160,"wang, wei(2024)",stress,salt+alkali,300mm+100mm,Combined salinity and alkalinity,"Wang et al. 2024, Table 1: NaCl and alkaline salts applied together."
+AP,512,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+AP,513,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+AP,514,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+AP,574,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,575,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,576,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,577,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,578,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,579,186,"ouhaddou, redouane(2023)",stress,dry,50%fc,Salinity,User-confirmed salinity; Ouhaddou et al. 2023 used NaCl treatments (https://doi.org/10.3390/plants12213703). Source worksheet label retained.
+AP,601,197,"yuan, junjun(2022)",stress,pb,800mg/kg,Metal/metalloid,Extracted treatment label
+AP,602,197,"yuan, junjun(2022)",stress,pb,1600mg/kg,Metal/metalloid,Extracted treatment label
+AP,645,212,"krishNA, ram(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,648,213,"vallejos-torres, geomar(2022)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,649,213,"vallejos-torres, geomar(2022)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+AP,658,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,659,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,660,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,661,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,662,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,663,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,664,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,665,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,727,242,"ma, shilin(2022)",stress,salt,50,Salinity,Extracted treatment label
+AP,728,242,"ma, shilin(2022)",stress,salt,50,Salinity,Extracted treatment label
+AP,729,242,"ma, shilin(2022)",stress,salt,100,Salinity,Extracted treatment label
+AP,730,242,"ma, shilin(2022)",stress,salt,100,Salinity,Extracted treatment label
+AP,731,242,"ma, shilin(2022)",stress,salt,150,Salinity,Extracted treatment label
+AP,732,242,"ma, shilin(2022)",stress,salt,150,Salinity,Extracted treatment label
+AP,746,249,"beNAffari, wissal(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,748,249,"beNAffari, wissal(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,750,249,"beNAffari, wissal(2022)",stress,dry,NA,Drought,Extracted treatment label
+AP,792,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,793,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,794,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,813,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,814,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,815,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,816,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,817,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,818,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,819,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,820,278,"he,chao(2021)",stress,dry,NA,Drought,Extracted treatment label
+AP,827,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,828,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,829,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,830,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,831,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,832,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+AP,892,308,"he,chao(2019)",stress,dry,NA,Drought,Extracted treatment label
+AP,893,308,"he,chao(2019)",stress,dry,NA,Drought,Extracted treatment label
+AP,894,308,"he,chao(2019)",stress,dry,NA,Drought,Extracted treatment label
+AP,1081,355,"dong, liguo(2025)",stress,dry,NA,Drought,Extracted treatment label
+AP,1089,357,"nie, wanting(2025)",stress,pb,1000,Metal/metalloid,Extracted treatment label
+AP,1090,357,"nie, wanting(2025)",stress,pb,1000,Metal/metalloid,Extracted treatment label
+AP,1091,357,"nie, wanting(2025)",stress,pb,1000,Metal/metalloid,Extracted treatment label
+AP,1092,357,"nie, wanting(2025)",stress,pb,1000,Metal/metalloid,Extracted treatment label
+AP,1093,357,"nie, wanting(2025)",stress,pb,5000,Metal/metalloid,Extracted treatment label
+AP,1094,357,"nie, wanting(2025)",stress,pb,5000,Metal/metalloid,Extracted treatment label
+AP,1095,357,"nie, wanting(2025)",stress,pb,5000,Metal/metalloid,Extracted treatment label
+AP,1096,357,"nie, wanting(2025)",stress,pb,5000,Metal/metalloid,Extracted treatment label
+Phosphatase,3,1,josef kohler(2009),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,4,1,josef kohler(2009),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,6,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,7,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,9,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,10,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,12,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,13,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,15,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,16,1,josef kohler(2010),stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,134,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,135,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,136,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,137,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,138,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,139,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,140,22,"hidri, rabaa(2019)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,155,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,156,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,157,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,158,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,159,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,160,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,161,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,162,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,163,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,164,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,165,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,166,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,167,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,168,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,169,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,170,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,171,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,172,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,173,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,174,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,175,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,176,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,177,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,178,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,179,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,180,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,181,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,182,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,183,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,184,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,185,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,186,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,187,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,188,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,189,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,190,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,191,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,192,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,193,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,194,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,195,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,196,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,211,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,212,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,213,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,214,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,215,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,216,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,217,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,218,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,219,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,220,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,221,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,222,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,223,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,224,23,"zhang, huanshi(2011)",stress,salt,100,Salinity,Extracted treatment label
+Phosphatase,225,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,226,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,227,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,228,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,229,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,230,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,231,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,232,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,233,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,234,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,235,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,236,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,237,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,238,23,"zhang, huanshi(2011)",stress,salt,200,Salinity,Extracted treatment label
+Phosphatase,239,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,240,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,241,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,242,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,243,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,244,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,245,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,246,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,247,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,248,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,249,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,250,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,251,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,252,23,"zhang, huanshi(2011)",stress,salt,300,Salinity,Extracted treatment label
+Phosphatase,395,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,396,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,465,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,466,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,467,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,471,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,472,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,473,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,477,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,478,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,479,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,483,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,484,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,485,52,"wu, qiang-sheng(2011)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,518,64,"fernÃ¡ndez, d. a.(2012)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,520,64,"fernÃ¡ndez, d. a.(2012)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,522,64,"fernÃ¡ndez, d. a.(2012)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,524,64,"fernÃ¡ndez, d. a.(2012)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,542,71,"cheng, hui-qian(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,544,71,"cheng, hui-qian(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,576,79,"li, mengying(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,578,79,"li, mengying(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,591,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,592,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,593,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,594,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,595,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,596,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,597,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,598,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,599,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,600,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,601,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,602,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,603,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,604,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,605,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,606,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,607,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,608,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,609,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,610,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,621,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,622,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,623,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,624,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,625,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,626,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,627,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,628,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,629,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,630,81,"shabaan, muhammad(2022)",stress,salt,5 ds/m,Salinity,Extracted treatment label
+Phosphatase,631,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,632,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,633,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,634,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,635,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,636,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,637,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,638,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,639,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,640,81,"shabaan, muhammad(2022)",stress,salt,10 ds/m,Salinity,Extracted treatment label
+Phosphatase,701,93,"he, lizhiï¼2024ï¼",stress,heavy metal,cd,Metal/metalloid,Extracted treatment label
+Phosphatase,703,93,"he, lizhiï¼2024ï¼",stress,heavy metal,cd,Metal/metalloid,Extracted treatment label
+Phosphatase,720,98,"liu, hui(2015)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,721,98,"liu, hui(2015)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,722,98,"liu, hui(2015)",stress,cd,100mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,749,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,751,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,753,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,755,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,757,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,759,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,761,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,763,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,767,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,768,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,769,104,"slimani, aimanï¼2023ï¼",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,773,106,"xiao, yan(2021)",stress,cd,10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,774,106,"xiao, yan(2021)",stress,cd,20mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,775,106,"xiao, yan(2021)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,777,106,"xiao, yan(2021)",stress,cd,10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,778,106,"xiao, yan(2021)",stress,cd,20mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,779,106,"xiao, yan(2021)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,781,107,"sun, dongnian(2021)",stress,polychloriNAted biphenyls,NA,Organic contamination,Extracted treatment label
+Phosphatase,821,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,822,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,823,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,824,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,825,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,826,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,827,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,828,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,829,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,830,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,831,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,832,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,833,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,834,122,"NAder, aya ahmed(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,846,131,"shi, liNA(2023)",stress,NA,NA,Salinity,"Shi et al. 2023, Fig. 5: saline versus neutral soil"
+Phosphatase,848,131,"shi, liNA(2023)",stress,NA,NA,Salinity,"Shi et al. 2023, Fig. 5: saline versus neutral soil"
+Phosphatase,850,131,"shi, liNA(2023)",stress,NA,NA,Salinity,"Shi et al. 2023, Fig. 5: saline versus neutral soil"
+Phosphatase,944,152,"yang, deng(2024)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,945,152,"yang, deng(2024)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,946,152,"yang, deng(2024)",stress,cd,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,970,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,971,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,972,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,976,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,977,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,978,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1001,197,"yuan, junjun(2022)",stress,pb,800mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1002,197,"yuan, junjun(2022)",stress,pb,1600mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1047,212,"krishNA, ram(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1056,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1057,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1058,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1059,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1060,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1061,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1062,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1063,215,"li, min(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1232,229,"silambarasan, sivagNANAm(2022)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1233,229,"silambarasan, sivagNANAm(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1235,229,"silambarasan, sivagNANAm(2022)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1236,229,"silambarasan, sivagNANAm(2022)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1237,230,"liu, xingwang(2022)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,1238,230,"liu, xingwang(2022)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+Phosphatase,1269,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1270,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1271,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1272,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1273,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1274,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1275,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1276,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1281,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1282,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1283,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1284,253,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1285,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1286,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1287,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1288,253,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1299,257,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1300,257,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1301,257,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1302,257,"bisht, aditi(2022)",stress,cd,25mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1303,257,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1304,257,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1305,257,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1306,257,"bisht, aditi(2022)",stress,cd,50mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1325,266,"nikolaidou, charitini(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1326,266,"nikolaidou, charitini(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1327,266,"nikolaidou, charitini(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1349,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1350,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1351,272,"duan,bingbing(2021)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1369,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1370,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1371,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1372,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1373,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1374,282,"qi, ruixue(2021)",stress,salt,NA,Salinity,Extracted treatment label
+Phosphatase,1413,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1414,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1415,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1416,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1417,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1418,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1419,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1420,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1421,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1422,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1423,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1424,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1431,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1432,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1433,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1434,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1435,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1436,292,"garg, neera(2021)",stress,as(â´),60mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1437,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1438,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1439,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1440,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1441,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1442,292,"garg, neera(2021)",stress,as(â²),10mg/kg,Metal/metalloid,Extracted treatment label
+Phosphatase,1452,294,"kumar, akhilesh(2021)",stress,50mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1453,294,"kumar, akhilesh(2021)",stress,100mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1454,294,"kumar, akhilesh(2021)",stress,200mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1455,294,"kumar, akhilesh(2021)",stress,300mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1457,294,"kumar, akhilesh(2021)",stress,50mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1458,294,"kumar, akhilesh(2021)",stress,100mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1459,294,"kumar, akhilesh(2021)",stress,200mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1460,294,"kumar, akhilesh(2021)",stress,300mm,NA,Salinity,"Kumar et al. 2021, p. 4: NaCl treatment concentrations"
+Phosphatase,1684,366,"jing,dawei(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1688,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1689,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1690,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1694,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1695,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+Phosphatase,1696,367,"malik, laraib(2024)",stress,dry,NA,Drought,Extracted treatment label
+TP,20,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+TP,21,44,"duan, chengjiao(2019)",stress,heavy metal,NA,Metal/metalloid,Extracted treatment label
+TP,42,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+TP,44,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+TP,46,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+TP,48,103,"han,yanyan(2022)",stress,dry,NA,Drought,Extracted treatment label
+TP,74,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+TP,75,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+TP,76,172,"ahmad ansari, firoz(2023)",stress,dry,NA,Drought,Extracted treatment label
+TP,112,239,"liu, hui(2022)",stress,salt,200nmom/l,Salinity,Extracted treatment label
+TP,113,239,"liu, hui(2022)",stress,salt,200nmom/l,Salinity,Extracted treatment label
+TP,114,239,"liu, hui(2022)",stress,salt,200nmom/l,Salinity,Extracted treatment label
+TP,117,242,"ma, shilin(2022)",stress,salt,50,Salinity,Extracted treatment label
+TP,118,242,"ma, shilin(2022)",stress,salt,50,Salinity,Extracted treatment label
+TP,119,242,"ma, shilin(2022)",stress,salt,100,Salinity,Extracted treatment label
+TP,120,242,"ma, shilin(2022)",stress,salt,100,Salinity,Extracted treatment label
+TP,121,242,"ma, shilin(2022)",stress,salt,150,Salinity,Extracted treatment label
+TP,122,242,"ma, shilin(2022)",stress,salt,150,Salinity,Extracted treatment label
