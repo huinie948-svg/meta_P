@@ -1,3 +1,0 @@
-"Sample","Observations","Studies","Countries","MAP_min_mm","MAP_max_mm","Slope_per_100mm","CI_lower","CI_upper","P","High_MAP_threshold_mm","High_MAP_studies","High_MAP_observations","High_MAP_countries"
-"All field studies",270,41,11,1,1654,0.00431506945428185,-0.0164369726081348,0.0250671115166985,0.683608113433112,996,11,51,5
-"Excluding China",216,28,10,1,1654,-0.00747504283183725,-0.031228963203321,0.0162788775396465,0.537383407855789,996,5,29,4
