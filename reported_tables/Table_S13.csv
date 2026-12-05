@@ -1,0 +1,106 @@
+Fig.,Endpoint,Panel or group,Included,Observations not included
+S4,Phosphatase,Acid phosphatase | bulk,311 (48),"1,395/1,706 (81.8%)"
+S4,Phosphatase,Acid phosphatase | rhizosphere,411 (70),"1,295/1,706 (75.9%)"
+S4,Phosphatase,Acid phosphatase | compartment coverage,722 (116),"984/1,706 (57.7%)"
+S4,Phosphatase,Neutral phosphatase (original PDE-coded group) | bulk,97 (14),"1,609/1,706 (94.3%)"
+S4,Phosphatase,Neutral phosphatase (original PDE-coded group) | rhizosphere,55 (9),"1,651/1,706 (96.8%)"
+S4,Phosphatase,Neutral phosphatase (original PDE-coded group) | compartment coverage,152 (22),"1,554/1,706 (91.1%)"
+S4,Phosphatase,Alkaline phosphatase | bulk,323 (43),"1,383/1,706 (81.1%)"
+S4,Phosphatase,Alkaline phosphatase | rhizosphere,371 (60),"1,335/1,706 (78.3%)"
+S4,Phosphatase,Alkaline phosphatase | compartment coverage,694 (98),"1,012/1,706 (59.3%)"
+S4,Phosphatase,Enzyme-class coverage,"1,571 (178)","135/1,706 (7.9%)"
+S5,AP,Bacteria cfu ha soil,8 (3),"1,106/1,114 (99.3%)"
+S5,AP,Bacteria cfu kg soil,59 (17),"1,055/1,114 (94.7%)"
+S5,AP,Fungi cfu kg soil,11 (4),"1,103/1,114 (99.0%)"
+S5,AP,AMF propagules kg soil,5 (2),"1,109/1,114 (99.6%)"
+S5,AP,AMF spores kg soil,46 (9),"1,068/1,114 (95.9%)"
+S5,Phosphatase,Bacteria cfu kg soil,109 (20),"1,597/1,706 (93.6%)"
+S5,Phosphatase,fungi cfu kg soil,28 (4),"1,678/1,706 (98.4%)"
+S5,Phosphatase,AMF propagules kg soil,5 (2),"1,701/1,706 (99.7%)"
+S5,Phosphatase,AMF spores kg soil,153 (13),"1,553/1,706 (91.0%)"
+S5,TP,AMF spores kg soil,13 (3),174/187 (93.0%)
+S6,AP,Initial soil pH,727 (140),"387/1,114 (34.7%)"
+S6,AP,Soil total C,46 (10),"1,068/1,114 (95.9%)"
+S6,AP,Soil organic C,398 (89),"716/1,114 (64.3%)"
+S6,AP,Soil total N,211 (56),"903/1,114 (81.1%)"
+S6,AP,Soil total P,131 (41),"983/1,114 (88.2%)"
+S6,AP,Soil total K,62 (17),"1,052/1,114 (94.4%)"
+S6,AP,Soil available N,63 (14),"1,051/1,114 (94.3%)"
+S6,AP,Soil available P,411 (90),"703/1,114 (63.1%)"
+S6,AP,Soil available K,155 (35),"959/1,114 (86.1%)"
+S6,Phosphatase,Initial soil pH | original fitted model,"1,010 (127)","696/1,706 (40.8%)"
+S6,Phosphatase,Soil organic C,591 (80),"1,115/1,706 (65.4%)"
+S6,Phosphatase,Soil total N,198 (42),"1,508/1,706 (88.4%)"
+S6,Phosphatase,Soil total P,255 (35),"1,451/1,706 (85.1%)"
+S6,Phosphatase,Soil organic P,31 (5),"1,675/1,706 (98.2%)"
+S6,Phosphatase,Soil total K,61 (13),"1,645/1,706 (96.4%)"
+S6,Phosphatase,Soil available N,56 (9),"1,650/1,706 (96.7%)"
+S6,Phosphatase,Soil available P,587 (82),"1,119/1,706 (65.6%)"
+S6,Phosphatase,Soil available K,184 (31),"1,522/1,706 (89.2%)"
+S6,TP,Initial soil pH,125 (34),62/187 (33.2%)
+S6,TP,Soil total C,21 (5),166/187 (88.8%)
+S6,TP,Soil organic C,81 (23),106/187 (56.7%)
+S6,TP,Soil total N,96 (26),91/187 (48.7%)
+S6,TP,Soil total P,62 (19),125/187 (66.8%)
+S6,TP,Soil total K,41 (11),146/187 (78.1%)
+S6,TP,Soil available P,55 (19),132/187 (70.6%)
+S6,TP,Soil available K,34 (11),153/187 (81.8%)
+S7,AP,Acidic,142 (32),"972/1,114 (87.3%)"
+S7,AP,Neutral,185 (34),"929/1,114 (83.4%)"
+S7,AP,Alkaline,298 (60),"816/1,114 (73.2%)"
+S7,Phosphatase,Acidic,166 (26),"1,540/1,706 (90.3%)"
+S7,Phosphatase,Neutral,137 (15),"1,569/1,706 (92.0%)"
+S7,Phosphatase,Alkaline,300 (37),"1,406/1,706 (82.4%)"
+S7,TP,Acidic,35 (11),152/187 (81.3%)
+S7,TP,Neutral,12 (5),175/187 (93.6%)
+S7,TP,Alkaline,32 (9),155/187 (82.9%)
+S8,AP,Experimental duration,934 (177),"180/1,114 (16.2%)"
+S8,Phosphatase,Experimental duration,"1,375 (173)","331/1,706 (19.4%)"
+S8,TP,Experimental duration,171 (44),16/187 (8.6%)
+S9,AP,Yield,162 (28),"952/1,114 (85.5%)"
+S9,AP,Plant biomass,288 (48),"826/1,114 (74.1%)"
+S9,AP,Leaf biomass,6 (1),"1,108/1,114 (99.5%)"
+S9,AP,Shoot biomass,512 (86),"602/1,114 (54.0%)"
+S9,AP,Root biomass,534 (91),"580/1,114 (52.1%)"
+S9,Phosphatase,Yield,119 (16),"1,587/1,706 (93.0%)"
+S9,Phosphatase,Plant biomass,259 (34),"1,447/1,706 (84.8%)"
+S9,Phosphatase,Leaf biomass,62 (5),"1,644/1,706 (96.4%)"
+S9,Phosphatase,Shoot biomass,703 (88),"1,003/1,706 (58.8%)"
+S9,Phosphatase,Root biomass,651 (89),"1,055/1,706 (61.8%)"
+S9,TP,Yield,13 (4),174/187 (93.0%)
+S9,TP,Plant biomass,39 (11),148/187 (79.1%)
+S9,TP,Shoot biomass,73 (19),114/187 (61.0%)
+S9,TP,Root biomass,81 (19),106/187 (56.7%)
+S10,AP,Leaf P,73 (12),"1,041/1,114 (93.4%)"
+S10,AP,Grain P,33 (6),"1,081/1,114 (97.0%)"
+S10,AP,Shoot P,117 (28),"997/1,114 (89.5%)"
+S10,AP,Root P,108 (25),"1,006/1,114 (90.3%)"
+S10,AP,Whole-plant P,125 (22),"989/1,114 (88.8%)"
+S10,Phosphatase,Leaf P,125 (11),"1,581/1,706 (92.7%)"
+S10,Phosphatase,Grain P,86 (5),"1,620/1,706 (95.0%)"
+S10,Phosphatase,Shoot P,142 (28),"1,564/1,706 (91.7%)"
+S10,Phosphatase,Root P,168 (26),"1,538/1,706 (90.2%)"
+S10,Phosphatase,Whole-plant P,261 (17),"1,445/1,706 (84.7%)"
+S10,TP,Leaf P,23 (4),164/187 (87.7%)
+S10,TP,Grain P,6 (1),181/187 (96.8%)
+S10,TP,Shoot P,11 (4),176/187 (94.1%)
+S10,TP,Root P,25 (7),162/187 (86.6%)
+S10,TP,Whole-plant P,13 (4),174/187 (93.0%)
+S11,AP,A | Five classified methods,604 (111),"510/1,114 (45.8%)"
+S11,AP,B | Olsen + Bray,542 (104),"572/1,114 (51.3%)"
+S11,AP,B/C | Olsen,449 (83),"665/1,114 (59.7%)"
+S11,AP,B | Bray,93 (22),"1,021/1,114 (91.7%)"
+S11,AP,"D | Olsen + Bray, pH 5–<8",363 (68),"751/1,114 (67.4%)"
+S11,AP,"D | olsen, pH 5–<8",283 (52),"831/1,114 (74.6%)"
+S11,AP,"D | bray, pH 5–<8",80 (17),"1,034/1,114 (92.8%)"
+S13,Phosphatase,Acid phosphatase | PNPP,536 (75),"1,170/1,706 (68.6%)"
+S13,Phosphatase,Acid phosphatase | Disodium phenyl phosphate,77 (17),"1,629/1,706 (95.5%)"
+S13,Phosphatase,Acid phosphatase | 4-MUF phosphate,26 (4),"1,680/1,706 (98.5%)"
+S13,Phosphatase,Acid phosphatase | substrate coverage,639 (96),"1,067/1,706 (62.5%)"
+S13,Phosphatase,Alkaline phosphatase | PNPP,422 (64),"1,284/1,706 (75.3%)"
+S13,Phosphatase,Alkaline phosphatase | Disodium phenyl phosphate,231 (21),"1,475/1,706 (86.5%)"
+S13,Phosphatase,Alkaline phosphatase | 4-MUF phosphate,0 (0),"1,706/1,706 (100.0%)"
+S13,Phosphatase,Alkaline phosphatase | substrate coverage,653 (85),"1,053/1,706 (61.7%)"
+S13,Phosphatase,Neutral phosphatase | PNPP,34 (6),"1,672/1,706 (98.0%)"
+S13,Phosphatase,Neutral phosphatase | Disodium phenyl phosphate,26 (9),"1,680/1,706 (98.5%)"
+S13,Phosphatase,Neutral phosphatase | substrate coverage,60 (15),"1,646/1,706 (96.5%)"

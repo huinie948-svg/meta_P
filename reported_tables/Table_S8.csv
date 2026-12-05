@@ -1,0 +1,36 @@
+Endpoint,Predictor,Input and included,Missing before imputation
+AP,Any predictor,"1,114 (205)","1,114/1,114 (100.0%)"
+AP,Experimental duration,"1,114 (205)","180/1,114 (16.2%)"
+AP,Initial soil pH,"1,114 (205)","245/1,114 (22.0%)"
+AP,Soil total C,"1,114 (205)","1,065/1,114 (95.6%)"
+AP,Soil organic C,"1,114 (205)","607/1,114 (54.5%)"
+AP,Soil total N,"1,114 (205)","857/1,114 (76.9%)"
+AP,Soil total P,"1,114 (205)","964/1,114 (86.5%)"
+AP,Soil total K,"1,114 (205)","1,044/1,114 (93.7%)"
+AP,Soil available N,"1,114 (205)","1,018/1,114 (91.4%)"
+AP,Soil available P,"1,114 (205)","610/1,114 (54.8%)"
+AP,Soil available K,"1,114 (205)","923/1,114 (82.9%)"
+AP,Soil organic P,"1,114 (205)","1,112/1,114 (99.8%)"
+Phosphatase,Any predictor,"1,706 (197)","1,706/1,706 (100.0%)"
+Phosphatase,Experimental duration,"1,706 (197)","331/1,706 (19.4%)"
+Phosphatase,Initial soil pH,"1,706 (197)","423/1,706 (24.8%)"
+Phosphatase,Soil total C,"1,706 (197)","1,685/1,706 (98.8%)"
+Phosphatase,Soil organic C,"1,706 (197)","1,003/1,706 (58.8%)"
+Phosphatase,Soil total N,"1,706 (197)","1,487/1,706 (87.2%)"
+Phosphatase,Soil total P,"1,706 (197)","1,442/1,706 (84.5%)"
+Phosphatase,Soil total K,"1,706 (197)","1,637/1,706 (96.0%)"
+Phosphatase,Soil available N,"1,706 (197)","1,617/1,706 (94.8%)"
+Phosphatase,Soil available P,"1,706 (197)","985/1,706 (57.7%)"
+Phosphatase,Soil available K,"1,706 (197)","1,473/1,706 (86.3%)"
+Phosphatase,Soil organic P,"1,706 (197)","1,675/1,706 (98.2%)"
+TP,Any predictor,187 (49),187/187 (100.0%)
+TP,Experimental duration,187 (49),16/187 (8.6%)
+TP,Initial soil pH,187 (49),53/187 (28.3%)
+TP,Soil total C,187 (49),163/187 (87.2%)
+TP,Soil organic C,187 (49),102/187 (54.5%)
+TP,Soil total N,187 (49),86/187 (46.0%)
+TP,Soil total P,187 (49),120/187 (64.2%)
+TP,Soil total K,187 (49),144/187 (77.0%)
+TP,Soil available N,187 (49),176/187 (94.1%)
+TP,Soil available P,187 (49),128/187 (68.4%)
+TP,Soil available K,187 (49),153/187 (81.8%)

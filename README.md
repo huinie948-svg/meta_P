@@ -1,115 +1,64 @@
 # Microbial inoculants and soil phosphorus: data and analysis
 
-This repository contains the data, R code, and selected analysis outputs for:
+This repository supports the revised manuscript **Context-dependent effects of
+microbial inoculants on soil phosphorus availability and plant performance: A
+global meta-analysis** (JIA-2026-3878).
 
-> Context-dependent effects of microbial inoculants on soil phosphorus
-> availability and phosphatase activity: a global meta-analysis
+The dataset comprises 3,007 observations from 308 studies: 1,114 for soil
+available phosphorus (AP), 1,706 for phosphatase activity, and 187 for total
+phosphorus (TP). The public extraction workbook and analysis tables omit the
+three inoculum-description columns. The inoculant-type moderator, study
+identifiers, outcome measurements, effect sizes and sampling variances are
+retained. Older inoculum-description subgroup blocks were removed from the
+endpoint scripts because they do not run against the public tables.
 
-The analysis includes 308 studies and 3007 observations. The three primary
-soil endpoints are available phosphorus (AP), phosphatase activity, and total
-phosphorus (TP).
+## Data and scripts
 
-## Effect-size convention
+| Analysis | Inputs and scripts |
+| --- | --- |
+| Overall models and endpoint analyses | `AP/`, `phosphatase/`, `TP/`; each folder contains its endpoint script, source table, effect-size table and dose-specific files |
+| Assumed sampling correlations and missing variances | `robust_sensitivity_analysis.R`; archived results in `robustness_results/` |
+| Three-level heterogeneity and dose | `JIA/revision/fit_comment3_three_level.R`, `JIA/revision/fit_comment1_dose_units.R` |
+| Stress and amendment subgroups | `JIA/revision/stress_subgroups.R`, `JIA/revision/stress_cr2_checks.R`, `JIA/revision/co_amendment_subgroups.R` |
+| Phosphatase assay types and substrates | `JIA/revision/fit_fig3_phosphatase_types.R`, `JIA/revision/fit_phosphatase_substrate_three_enzymes.R`; use `data_collection.xlsx` |
+| Predictor importance and exploratory structural equation models | `JIA/revision/run_rfPermute_999.R`, `SEM/SEM.R` |
+| Plant phosphorus accumulation | `JIA/revision/summarize_comment4_plant_p_accumulation.py` and `plant_p_observations.csv` in the same folder |
+| Geography and field climate | `map/`, `JIA/revision/Geographic_coverage/`, and its `Field_climate/Original_coordinates/` subfolder |
 
-The primary effect size is the natural-log response ratio:
+The workbook is a values-only snapshot. Models use the archived effect-size
+tables when those were the analysis inputs. In the endpoint scripts, `RR` is
+the natural-log response ratio and `Vi` is its sampling variance. The plant
+phosphorus input contains reported analysis values and the recorded
+cross-endpoint matching decision. The public script reproduces the
+study-weighted summaries from those decisions.
 
-```text
-yi_lnRR = ln(mean_inoculated / mean_control)
-```
-
-Its sampling variance is `vi_lnRR`. In the endpoint scripts, `RR` and `Vi` are
-retained only as legacy aliases for `yi_lnRR` and `vi_lnRR`. `RR` is therefore
-on the lnRR scale and must not be exponentiated before model fitting.
-
-## Repository structure
-
-```text
-AP/                         AP data and endpoint analysis
-phosphatase/                phosphatase data and endpoint analysis
-TP/                         TP data and endpoint analysis
-SEM/                        data and exploratory piecewise SEM analysis
-map/                        study-location data and map script
-robustness_results/         selected sensitivity-analysis outputs
-robust_sensitivity_analysis.R
-data_dictionary_effect_sizes.csv
-```
-
-Main input files:
-
-- `AP/ap.csv`
-- `phosphatase/phophatase.csv`
-- `TP/TP.csv`
-- `AP/ap_effects.csv`
-- `phosphatase/ap_effects.csv`
-- `TP/ap_effects.csv`
-- `SEM/data_collection.csv`
-
-## Analysis scripts
-
-- `AP/ap.R`: AP effect sizes, overall and subgroup meta-analysis,
-  dose-response analyses, correlations, and random forest importance.
-- `phosphatase/phosphatase.R`: phosphatase analyses.
-- `TP/TP.R`: TP analyses.
-- `robust_sensitivity_analysis.R`: StudyID random-intercept models, assumed
-  within-study sampling correlations, and missing-variance sensitivity
-  analyses reported in Supplementary Table S1.
-- `SEM/SEM.R`: exploratory observational piecewise SEMs.
-- `map/map.R`: geographic distribution map.
-
-The random forest models are used for predictor-importance analysis. The
-piecewise SEMs are exploratory observational path analyses and should not be
-interpreted as causal mediation tests.
+`reported_tables/` includes the submitted publication-bias tables (S2–S4),
+the AP extraction-method table (S7), and supplementary reporting tables
+(S8, S9, S13). These CSVs preserve the results reported in the supplement.
+The original scripts for the final publication-bias and AP extraction-method
+analyses are not included in this release.
 
 ## Running the analyses
 
-Run the endpoint scripts from their respective folders because they use
-folder-relative input paths.
+Use R 4.5 and install the analysis packages used by each script. Key packages
+include `metafor`, `clubSandwich`, `lmerTest`, `readxl`, `multcompView`,
+`orchaRd`, `ggplot2`, `patchwork`, `maps`, `piecewiseSEM`, `randomForest`,
+and `rfPermute`. The plant phosphorus script requires Python with SciPy and
+Matplotlib. The archived session information is in `robustness_results/`.
 
-Run the robustness analysis from the repository root:
+Run the revision scripts and robustness analysis from the repository root:
 
-```bash
+```sh
 Rscript robust_sensitivity_analysis.R
+Rscript JIA/revision/co_amendment_subgroups.R
+Rscript JIA/revision/fit_fig3_phosphatase_types.R
+python JIA/revision/summarize_comment4_plant_p_accumulation.py
 ```
 
-To run selected endpoints:
+Pass `--plot` to the amendment script to generate the panels. Run the legacy
+endpoint, SEM and map scripts from their respective directories. Some legacy
+diagnostic sections use interactive file selection. The revised analyses and
+analysis-ready tables are listed above.
 
-```bash
-ENDPOINTS=AP Rscript robust_sensitivity_analysis.R
-ENDPOINTS=AP,Phosphatase,TP Rscript robust_sensitivity_analysis.R
-```
-
-Valid endpoint names are `AP`, `Phosphatase`, and `TP`. Outputs are written to
-`robustness_results/`.
-
-The endpoint scripts retain interactive `file.choose()` calls in some
-dose-response sections. Select the unit-specific CSV whose filename matches
-the object being created in that section. These interactive sections are not
-used by `robust_sensitivity_analysis.R`.
-
-## Key outputs
-
-- `robustness_results/overall_sensitivity_results_all.csv`
-- `robustness_results/session_info.txt`
-
-## Software
-
-The sensitivity analysis was verified with:
-
-- R 4.5.2
-- metafor 4.8-0
-- Matrix 1.7-4
-- nlme 3.1-168
-
-The complete session information is provided in
-`robustness_results/session_info.txt`.
-
-## Data interpretation
-
-Stress and fertilization are broad operational categories that combine
-different experimental conditions. The yield SEM contains 27 observations
-from three studies and is not used as primary mechanistic evidence.
-
-## Archived version
-
-The fixed archive associated with the manuscript is available at
+The versioned archive is maintained on Figshare at
 https://doi.org/10.6084/m9.figshare.31894483.

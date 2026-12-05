@@ -1,0 +1,4 @@
+"endpoint","total","observations","studies","QM","df","p","adjustment","significant_pairs"
+"AP",1114,1114,205,5407.33525007333,6,0,"holm",17
+"Phosphatase",1706,1705,197,2038.33633628136,6,0,"holm",10
+"TP",187,186,49,4400.74838539544,5,0,"holm",14

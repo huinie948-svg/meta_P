@@ -1,0 +1,17 @@
+"study.id","Country","MAP_mm","Sample","Observations"
+210,"Cameroon",1654,"All field studies",9
+223,"Pakistan",1579,"All field studies",10
+280,"Brazil",1522,"All field studies",2
+123,"China",1495,"All field studies",1
+196,"China",1474,"All field studies",1
+126,"Brazil",1396,"All field studies",6
+265,"China",1182,"All field studies",9
+90,"China",1111,"All field studies",2
+78,"China",1062,"All field studies",6
+212,"India",1045,"All field studies",2
+179,"China",996,"All field studies",3
+210,"Cameroon",1654,"Excluding China",9
+223,"Pakistan",1579,"Excluding China",10
+280,"Brazil",1522,"Excluding China",2
+126,"Brazil",1396,"Excluding China",6
+212,"India",1045,"Excluding China",2

@@ -1,0 +1,20 @@
+Analysis,Method or pH subset,k,Studies,Estimate or test statistic,P
+Coverage,Olsen-P,449,83,pH 4.62–9.10 (median 7.53)pH ≥ 8: 33 studies,
+,Bray-P,93,22,pH 3.90–8.52 (median 5.45)pH ≥ 8: 1 study,
+,Mehlich-P,36,3,pH 6.30–8.50 (median 6.50)pH ≥ 8: 1 study,
+,Resin-P,21,4,pH 5.80–8.39 (median 7.30)pH ≥ 8: 1 study,
+,Water-extractable P,5,1,pH 5.40–5.99 (median 5.99)pH ≥ 8: 0 studies,
+,Unreported method,123,29,pH 4.36–8.86 (median 7.40)pH ≥ 8: 10 studies,
+Interaction tests,Five methodsFull range,604,111,LR = 34.440 (7)CR2 F = 59.03 (2.88),<0.0010.0040
+,Five methodspH 5 to <8,418,73,LR = 8.276 (6)CR2 F = 17.13 (5.07),0.21860.0032
+,Five methodspH 5.40–7.78,352,61,LR = 12.806 (6)CR2 F = 12.38 (4.23),0.04620.0123
+,Olsen-P and Bray-PFull range,542,104,LR = 28.975 (2)CR2 F = 21.10,<0.001<0.001
+,Olsen-P and Bray-PpH 5 to <8,363,68,LR = 5.841 (2)CR2 F = 1.08,0.05390.407
+,Olsen-P and Bray-PpH 5.40–7.78,297,56,LR = 10.661 (2)CR2 F = 1.01,0.00480.435
+Quadratic term,"Full, common adjusted",542,104,"0.127 [0.061, 0.193]",0.0012
+,"Full, Olsen-P curve¹",449,83,"−0.0039 [−0.078, 0.070]",0.906
+,"Full, Bray-P curve¹",93,22,"0.097 [0.019, 0.175]",0.0197
+,"Olsen-P only, full",449,83,"−0.0088 [−0.082, 0.065]",0.793
+,"pH 5 to <8, common adjusted",363,68,"−0.142 [−0.383, 0.099]",0.212
+,"pH 5 to <8, Olsen-P only",283,52,"−0.067 [−0.210, 0.076]",0.303
+,"pH 5.40–7.78, common adjusted",297,56,"−0.210 [−0.516, 0.096]",0.135

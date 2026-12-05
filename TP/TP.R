@@ -642,135 +642,6 @@ print(significance_letters_sorted)
 
 
 
-### 8.5 Inoculum
-ap_Inoculum <- subset(ap, inoculum %in% c("bacteria yes","fungi yes", "amf yes", "amf inoculum yes", "mix yes"))
-#
-ap_Inoculum$inoculum <- droplevels(factor(ap_Inoculum$inoculum))
-# The number of Observations and StudyID
-group_summary <- ap_Inoculum %>%
-  group_by(inoculum) %>%
-  summarise(
-    Observations = n(),                   
-    Unique_StudyID = n_distinct(study.id)  
-  )
-print(group_summary)
-#A tibble: 5 × 3
-# inoculum         Observations Unique_StudyID
-# <fct>                   <int>          <int>
-#   1 amf inoculum yes            8              4
-# 2 amf yes                    44             11
-# 3 bacteria yes               96             28
-# 4 fungi yes                  26              7
-# 5 mix yes                     7              3
-
-overall_model_ap_Inoculum <- rma.mv(yi = RR, V = Vi, mods = ~ 0 + inoculum, random = ~ 1 | study.id, data = ap_Inoculum, method = "REML")
-# QM and p value
-summary(overall_model_ap_Inoculum)
-# Multivariate Meta-Analysis Model (k = 181; method: REML)
-# 
-# logLik       Deviance            AIC            BIC           AICc   
-# -2016886.3051   4033772.6101   4033784.6101   4033803.6330   4033785.1072   
-# 
-# Variance Components:
-#   
-#   estim    sqrt  nlvls  fixed    factor 
-# sigma^2    0.0325  0.1803     47     no  study.id 
-# 
-# Test for Residual Heterogeneity:
-#   QE(df = 176) = 4544443.6715, p-val < .0001
-# 
-# Test of Moderators (coefficients 1:5):
-#   QM(df = 5) = 8.2379, p-val = 0.1436
-# 
-# Model Results:
-#   
-#   estimate      se     zval    pval    ci.lb   ci.ub    
-# inoculumamf inoculum yes    0.0046  0.0406   0.1142  0.9091  -0.0749  0.0842    
-# inoculumamf yes             0.0097  0.0613   0.1587  0.8739  -0.1103  0.1298    
-# inoculumbacteria yes       -0.0236  0.0350  -0.6754  0.4994  -0.0921  0.0449    
-# inoculumfungi yes           0.1664  0.0690   2.4127  0.0158   0.0312  0.3015  * 
-#   inoculummix yes            -0.0305  0.0410  -0.7430  0.4575  -0.1109  0.0499    
-# 
-# ---
-#   Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
-
-
-# Extract model coefficients and covariance matrix
-p6 <- orchard_plot(overall_model_ap_Inoculum,
-                   mod = "inoculum",          # 截距模型用 "1"
-                   group = "study.id",
-                   xlab = "Effect size(lnRR)",
-                   trunk.size = 0.5,        # 组均值的置信区间粗细
-                   branch.size = 2,         # 预测区间粗细
-                   angle = 0,
-                   legend.pos = "none"      # 关闭右上角 Precision(1/SE) 图例
-) +
-  theme(
-    panel.grid.major = element_blank(),   # 去掉主网格
-    panel.grid.minor = element_blank(),   # 去掉次网格
-    panel.background = element_blank(),   # 透明背景
-    panel.border = element_rect(color = "black", fill = NA, linewidth = 0.6) # 保留边框（可选）
-  )
-p6
-coef_rotation <- coef(overall_model_ap_Inoculum)
-vcov_rotation <- vcov(overall_model_ap_Inoculum)
-# 定义多重比较函数
-pairwise_comparison <- function(coefs, vcovs, group1, group2) {
-  diff <- coefs[group1] - coefs[group2]
-  se_diff <- sqrt(vcovs[group1, group1] + vcovs[group2, group2] - 2 * vcovs[group1, group2])
-  z <- diff / se_diff
-  2 * (1 - pnorm(abs(z)))
-}
-
-group_names <- names(coef_rotation)
-
-# p matrix (raw)
-p_matrix <- matrix(1, nrow = length(group_names), ncol = length(group_names),
-                   dimnames = list(group_names, group_names))
-
-for (i in seq_along(group_names)) {
-  for (j in seq_along(group_names)) {
-    if (i < j) {
-      p_matrix[i, j] <- pairwise_comparison(coef_rotation, vcov_rotation, group_names[i], group_names[j])
-      p_matrix[j, i] <- p_matrix[i, j]
-    }
-  }
-}
-diag(p_matrix) <- 1
-
-# ---- p-adjust on upper triangle (non-NA only) ----
-idx <- which(upper.tri(p_matrix) & !is.na(p_matrix), arr.ind = TRUE)
-p_raw <- p_matrix[idx]
-p_adj <- p.adjust(p_raw, method = "holm")   # 或 "BH"/"bonferroni"
-
-p_matrix_adj <- p_matrix
-for (k in seq_len(nrow(idx))) {
-  i <- idx[k, 1]; j <- idx[k, 2]
-  p_matrix_adj[i, j] <- p_adj[k]
-  p_matrix_adj[j, i] <- p_adj[k]
-}
-diag(p_matrix_adj) <- 1
-
-# ---- sort by effect size (safe) ----
-rn <- rownames(p_matrix_adj)
-sorted_group_names <- rn[order(coef_rotation[rn], decreasing = TRUE, na.last = TRUE)]
-p_matrix_adj_sorted <- p_matrix_adj[sorted_group_names, sorted_group_names, drop = FALSE]
-
-# letters
-letters <- multcompLetters(p_matrix_adj_sorted)$Letters
-print(letters)
-# inoculumfungi yes          inoculumamf yes inoculumamf inoculum yes     inoculumbacteria yes          inoculummix yes 
-# "a"                     "a"                      "a"                      "a"                      "a" 
-
-
-
-
-
-
-
-
-
-
 ### 8.6 Inoculant.quantity
 ap_Inoculant.quantity <- subset(ap, inoculant.quantity %in% c("yes", "no"))
 #
@@ -1782,7 +1653,7 @@ print(letters)
 # fertilizerfertilizer fertilizerno fertilizer 
 # "a"                     "b" 
 #patchwork
-p1+p2+p3+p4+p5+p6+p7+p9+p10+p11+p12+p13+p14+p15+ plot_layout(ncol = 3)
+p1+p2+p3+p4+p5+p7+p9+p10+p11+p12+p13+p14+p15+ plot_layout(ncol = 3)
 #图片导出为23×20
 
 
